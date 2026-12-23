@@ -18,3 +18,7 @@ Account selection, Google Play purchases and app authentication are controlled b
 - Define a simple user workflow.
 - Prototype and test on a dedicated Android device.
 - Document which scenarios are supported before distributing an app.
+
+## Goodbyte Studio
+
+Explore the [Goodbyte Studio project portfolio](https://goodbyte-studio.github.io/goodbyte-studio-site/) for the studio's current project listings and updates.
