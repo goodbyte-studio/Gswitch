@@ -1,11 +1,20 @@
-<div align="center">
+# Gswitch
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A concept for making it easier to manage multiple Google accounts used with Android apps.
 
-  <h1>Built with AI Studio</h2>
+## Status
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+**Early-stage concept.** This repository currently contains documentation only. There is no installable app or verified implementation yet.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Goal
 
-</div>
+Explore whether Android's supported account-management and app settings can offer a clearer way to choose the appropriate Google account for an application, especially on devices where several accounts are signed in.
+
+Account selection, Google Play purchases and app authentication are controlled by Android, Google Play and individual apps. Gswitch does not currently change these rules or transfer licenses between accounts.
+
+## Next steps
+
+- Research supported account-selection APIs and platform limitations.
+- Define a simple user workflow.
+- Prototype and test on a dedicated Android device.
+- Document which scenarios are supported before distributing an app.
