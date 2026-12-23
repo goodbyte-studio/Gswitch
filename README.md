@@ -12,6 +12,10 @@ Explore whether Android's supported account-management and app settings can offe
 
 Account selection, Google Play purchases and app authentication are controlled by Android, Google Play and individual apps. Gswitch does not currently change these rules or transfer licenses between accounts.
 
+## License status
+
+A `LICENSE` file has not yet been published for this repository. Contact the maintainer before redistributing or relicensing its contents.
+
 ## Next steps
 
 - Research supported account-selection APIs and platform limitations.
